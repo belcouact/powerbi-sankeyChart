@@ -1,0 +1,31 @@
+Source,Destination,Weight
+Website,Social Media,500
+Website,Direct Traffic,800
+Website,Email Campaign,300
+Social Media,Facebook,250
+Social Media,Twitter,150
+Social Media,LinkedIn,100
+Direct Traffic,Organic Search,600
+Direct Traffic,Paid Ads,200
+Email Campaign,Newsletter,200
+Email Campaign,Promotions,100
+Organic Search,Product Pages,400
+Organic Search,Blog,200
+Paid Ads,Landing Page,150
+Paid Ads,Homepage,50
+Facebook,Engagement,150
+Facebook,Clicks,100
+Twitter,Retweets,80
+Twitter,Clicks,70
+LinkedIn,Connections,60
+LinkedIn,Messages,40
+Newsletter,Subscribers,150
+Newsletter,Unsubscribes,50
+Promotions,Conversions,70
+Promotions,Bounces,30
+Product Pages,Add to Cart,300
+Product Pages,Views,100
+Blog,Comments,100
+Blog,Shares,100
+Landing Page,Signups,100
+Landing Page,Exits,50

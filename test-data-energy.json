@@ -1,0 +1,102 @@
+[
+  {
+    "Source": "Energy Source",
+    "Destination": "Solar",
+    "Weight": 500
+  },
+  {
+    "Source": "Energy Source",
+    "Destination": "Wind",
+    "Weight": 400
+  },
+  {
+    "Source": "Energy Source",
+    "Destination": "Coal",
+    "Weight": 800
+  },
+  {
+    "Source": "Energy Source",
+    "Destination": "Natural Gas",
+    "Weight": 600
+  },
+  {
+    "Source": "Solar",
+    "Destination": "Residential",
+    "Weight": 200
+  },
+  {
+    "Source": "Solar",
+    "Destination": "Commercial",
+    "Weight": 150
+  },
+  {
+    "Source": "Solar",
+    "Destination": "Industrial",
+    "Weight": 100
+  },
+  {
+    "Source": "Solar",
+    "Destination": "Loss",
+    "Weight": 50
+  },
+  {
+    "Source": "Wind",
+    "Destination": "Residential",
+    "Weight": 150
+  },
+  {
+    "Source": "Wind",
+    "Destination": "Commercial",
+    "Weight": 120
+  },
+  {
+    "Source": "Wind",
+    "Destination": "Industrial",
+    "Weight": 80
+  },
+  {
+    "Source": "Wind",
+    "Destination": "Loss",
+    "Weight": 50
+  },
+  {
+    "Source": "Coal",
+    "Destination": "Residential",
+    "Weight": 100
+  },
+  {
+    "Source": "Coal",
+    "Destination": "Commercial",
+    "Weight": 200
+  },
+  {
+    "Source": "Coal",
+    "Destination": "Industrial",
+    "Weight": 400
+  },
+  {
+    "Source": "Coal",
+    "Destination": "Loss",
+    "Weight": 100
+  },
+  {
+    "Source": "Natural Gas",
+    "Destination": "Residential",
+    "Weight": 250
+  },
+  {
+    "Source": "Natural Gas",
+    "Destination": "Commercial",
+    "Weight": 150
+  },
+  {
+    "Source": "Natural Gas",
+    "Destination": "Industrial",
+    "Weight": 150
+  },
+  {
+    "Source": "Natural Gas",
+    "Destination": "Loss",
+    "Weight": 50
+  }
+]

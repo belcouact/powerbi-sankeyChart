@@ -1,0 +1,31 @@
+Source,Destination,Weight
+Raw Materials,Steel,1000
+Raw Materials,Aluminum,600
+Raw Materials,Plastic,400
+Raw Materials,Glass,300
+Steel,Car Body,500
+Steel,Engine Parts,300
+Steel,Chassis,200
+Aluminum,Wheels,250
+Aluminum,Engine Parts,200
+Aluminum,Interior,150
+Plastic,Interior,200
+Plastic,Dashboard,100
+Plastic,Bumpers,100
+Glass,Windshield,150
+Glass,Windows,100
+Glass,Mirrors,50
+Car Body,Assembly Line,500
+Engine Parts,Assembly Line,500
+Chassis,Assembly Line,200
+Wheels,Assembly Line,250
+Interior,Assembly Line,350
+Dashboard,Assembly Line,100
+Bumpers,Assembly Line,100
+Windshield,Assembly Line,150
+Windows,Assembly Line,100
+Mirrors,Assembly Line,50
+Assembly Line,Finished Cars,2000
+Assembly Line,Defects,100
+Finished Cars,Domestic Sales,1500
+Finished Cars,Export Sales,500

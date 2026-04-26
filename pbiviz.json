@@ -1,0 +1,25 @@
+{
+  "visual": {
+    "name": "sankeyCustomVisual",
+    "displayName": "Sankey Diagram",
+    "guid": "sankeyCustomVisualA1B2C3D4E5F6",
+    "visualClassName": "Visual",
+    "version": "1.0.0.0",
+    "description": "Advanced Sankey Diagram custom visual for Power BI with multi-stage support and enhanced formatting",
+    "supportUrl": "https://github.com/your-repo/sankey-custom-visual",
+    "gitHubUrl": ""
+  },
+  "apiVersion": "5.11.0",
+  "author": {
+    "name": "Alex Luo",
+    "email": "aluo@wlgore.com"
+  },
+  "assets": {
+    "icon": "assets/icon.png"
+  },
+  "externalJS": [],
+  "style": "style/visual.less",
+  "capabilities": "capabilities.json",
+  "dependencies": null,
+  "stringResources": []
+}

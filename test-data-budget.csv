@@ -1,0 +1,43 @@
+Source,Destination,Weight
+Total Budget,Marketing,500000
+Total Budget,Engineering,1200000
+Total Budget,Sales,400000
+Total Budget,Operations,600000
+Total Budget,HR,300000
+Marketing,Digital Ads,200000
+Marketing,Events,150000
+Marketing,Content,100000
+Marketing,PR,50000
+Engineering,Development,800000
+Engineering,Infrastructure,250000
+Engineering,Tools,150000
+Sales,Direct Sales,250000
+Sales,Channel Sales,100000
+Sales,Support,50000
+Operations,Logistics,350000
+Operations,Facilities,150000
+Operations,IT,100000
+HR,Recruiting,150000
+HR,Training,100000
+HR,Benefits,50000
+Digital Ads,Leads,120000
+Digital Ads,Brand Awareness,80000
+Events,Leads,100000
+Events,Partnerships,50000
+Content,Leads,60000
+Content,SEO,40000
+PR,Brand Awareness,50000
+Development,Product Launch,800000
+Infrastructure,Product Launch,250000
+Tools,Product Launch,150000
+Direct Sales,Revenue,200000
+Direct Sales,Contracts,50000
+Channel Sales,Revenue,80000
+Channel Sales,Partnerships,20000
+Support,Retention,50000
+Logistics,Delivery,350000
+Facilities,Operations,150000
+IT,Operations,100000
+Recruiting,Hires,150000
+Training,Employee Development,100000
+Benefits,Retention,50000
